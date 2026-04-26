@@ -6,8 +6,16 @@ Solicense is an open source project that can be integrated with existing systems
 
 ## License Server
 
+> C4 model here.
+
 ## Demo System
+
+> C4 model here.
 
 # 2. Technical Stack
 
 The technologies of Solicense are chosen with two criterias: how familiar to our developers and the deployment flexibility.
+
+## License Server
+
+## Demo System
