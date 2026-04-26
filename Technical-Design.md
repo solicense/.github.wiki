@@ -19,3 +19,7 @@ The technologies of Solicense are chosen with two criterias: how familiar to our
 ## License Server
 
 ## Demo System
+
+---
+
+Deployment: CI/CD with GitHub Actions, spinning up Azure resources with Terraform & Terragrunt.
